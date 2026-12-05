@@ -1,0 +1,16 @@
+[package]
+name = "integrationspruefung-oesterreich"
+version = "1.0.0"
+edition = "2021"
+description = "Austrian naturalisation statistics (Statistik Austria 1946-2026), OeIF integration exam pass rates and Staatsbuergerschaftstest rules as CSV"
+license = "CC-BY-4.0"
+authors = ["Nesra Vomigarbi"]
+homepage = "https://integrationspruefung.at/"
+repository = "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026"
+documentation = "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026#readme"
+readme = "README.md"
+keywords = ["austria", "citizenship", "naturalisation", "dataset", "statistics"]
+categories = ["science"]
+include = ["src/**", "data/*.csv", "README.md", "LICENSE", "CITATION.cff", "Cargo.toml"]
+
+[dependencies]

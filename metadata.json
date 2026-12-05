@@ -1,0 +1,55 @@
+{
+  "title": "Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026",
+  "title_de": "Staatsbürgerschaftstest und ÖIF-Integrationsprüfung: amtliche Regeln, Erfolgsquoten 2017–2025 und Einbürgerungsstatistik Österreich 1946–2026",
+  "short_description": "Open dataset by Integrationsprüfung (https://integrationspruefung.at/): Austrian naturalisation statistics from Statistik Austria (1946–2025 by Bundesland, quarters to Q3 2026, legal basis, nationality, age, § 58c), ÖIF integration exam A2/B1 attempts and pass rates 2017–2025 from parliamentary answers, and the rules of the Staatsbürgerschaftstest (StbP-V) and StbG. Official sources only, CC BY 4.0.",
+  "keywords": [
+    "Staatsbürgerschaftstest",
+    "Integrationsprüfung",
+    "ÖIF",
+    "Einbürgerung",
+    "Austria",
+    "Österreich",
+    "naturalisation",
+    "citizenship",
+    "Statistik Austria",
+    "open data"
+  ],
+  "author": "Nesra Vomigarbi",
+  "publisher_brand": "Integrationsprüfung",
+  "website": "https://integrationspruefung.at/",
+  "website_en": "https://integrationspruefung.at/en/",
+  "related_pages": [
+    "https://integrationspruefung.at/staatsbuergerschaftstest/",
+    "https://integrationspruefung.at/staatsbuergerschaft/",
+    "https://integrationspruefung.at/b1/",
+    "https://integrationspruefung.at/a2/"
+  ],
+  "license": "CC-BY-4.0",
+  "language": [
+    "de",
+    "en"
+  ],
+  "version": "1.0.0",
+  "date_checked": "2026-12-05",
+  "temporal_coverage": "1946-01-01/2026-09-30",
+  "spatial_coverage": "Austria (AT), 9 Bundesländer",
+  "upload_type": "dataset",
+  "files": [
+    "einbuergerungen_1946_2025_bundesland.csv",
+    "einbuergerungsrate_1991_2025_bundesland.csv",
+    "einbuergerungen_quartal_2002_2026_bundesland.csv",
+    "einbuergerungen_inland_merkmale_2014_2025.csv",
+    "einbuergerungen_rechtsgrund_2014_2025.csv",
+    "einbuergerungen_staatsangehoerigkeit_2014_2025.csv",
+    "einbuergerungen_alter_geschlecht_2014_2025.csv",
+    "einbuergerungen_2025_rechtsgrund_bundesland.csv",
+    "einbuergerungen_2025_staatsangehoerigkeit_bundesland.csv",
+    "einbuergerungen_58c_staatsangehoerigkeit_2021_2025.csv",
+    "oeif_integrationspruefung_antritte_2017_2023q1_bundesland.csv",
+    "oeif_integrationspruefung_erfolgsquote_2023_2025.csv",
+    "regeln_staatsbuergerschaftstest_integrationspruefung.csv",
+    "quellen.csv"
+  ],
+  "repository": "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026",
+  "suggested_citation": "Vomigarbi, N. (2026). Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026 (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026"
+}
