@@ -165,6 +165,10 @@ authors:
 type: dataset
 version: {VERSION}
 date-released: "2026-12-05"
+identifiers:
+  - type: doi
+    value: 10.17632/b7hvz2n8v2.1
+    description: "Mendeley Data"
 license: CC-BY-4.0
 url: "{SITE}"
 repository-code: "{REPO}"

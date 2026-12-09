@@ -116,6 +116,7 @@ Interaktives Übungstool auf Basis dieser Daten: [Integrationsprüfung](https://
 
 ## Also available on
 
+- [Mendeley Data (DOI 10.17632/b7hvz2n8v2.1)](https://doi.org/10.17632/b7hvz2n8v2.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/integrationspruefung-oesterreich-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/austria-naturalisations-19462026-and-if-exam)
 - [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/integrationspruefung-at-2026)
