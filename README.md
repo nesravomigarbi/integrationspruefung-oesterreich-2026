@@ -6,6 +6,7 @@ Interactive practice tool built on this dataset: [Integrationsprüfung](https://
 
 **Version 1.0.0 · Data checked on 5 December 2026 · License: CC BY 4.0**
 **Author:** Nesra Vomigarbi, Integrationsprüfung ([integrationspruefung.at](https://integrationspruefung.at/))
+**DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002137.svg)](https://doi.org/10.5281/zenodo.25002137) [10.5281/zenodo.25002137](https://doi.org/10.5281/zenodo.25002137) (all versions: [10.5281/zenodo.25002136](https://doi.org/10.5281/zenodo.25002136)) · Zenodo record: https://zenodo.org/records/25002137
 *German title: Staatsbürgerschaftstest und ÖIF-Integrationsprüfung: amtliche Regeln, Erfolgsquoten 2017–2025 und Einbürgerungsstatistik Österreich 1946–2026*
 
 Integrationsprüfung is an independent exam-preparation site. It is not a government service and does not speak for Statistik Austria, the ÖIF or any Austrian authority.
@@ -108,7 +109,7 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 - Laws and regulations (StbG, StbP-V) are official works without copyright (§ 7 UrhG).
 - ÖIF and parliamentary figures are facts quoted with their source; the documents themselves are not reproduced.
 
-> Vomigarbi, N. (2026). *Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026* (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026
+> Vomigarbi, N. (2026). *Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002137
 
 Interactive practice tool built on this dataset: [Integrationsprüfung](https://integrationspruefung.at/)
 
@@ -116,6 +117,7 @@ Interaktives Übungstool auf Basis dieser Daten: [Integrationsprüfung](https://
 
 ## Also available on
 
+- [Zenodo (DOI 10.5281/zenodo.25002137)](https://doi.org/10.5281/zenodo.25002137)
 - [Mendeley Data (DOI 10.17632/b7hvz2n8v2.1)](https://doi.org/10.17632/b7hvz2n8v2.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/integrationspruefung-oesterreich-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/austria-naturalisations-19462026-and-if-exam)

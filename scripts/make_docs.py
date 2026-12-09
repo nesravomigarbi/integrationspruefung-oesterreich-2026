@@ -43,6 +43,7 @@ Interactive practice tool built on this dataset: [Integrationsprüfung]({SITE})
 
 **Version {VERSION} · Data checked on {CHECKED} · License: CC BY 4.0**
 **Author:** Nesra Vomigarbi, Integrationsprüfung ([integrationspruefung.at]({SITE}))
+**DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002137.svg)](https://doi.org/10.5281/zenodo.25002137) [10.5281/zenodo.25002137](https://doi.org/10.5281/zenodo.25002137) (all versions: [10.5281/zenodo.25002136](https://doi.org/10.5281/zenodo.25002136)) · Zenodo record: https://zenodo.org/records/25002137
 *German title: {TITLE_DE}*
 
 Integrationsprüfung is an independent exam-preparation site. It is not a government service and does not speak for Statistik Austria, the ÖIF or any Austrian authority.
@@ -132,7 +133,7 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 - Laws and regulations (StbG, StbP-V) are official works without copyright (§ 7 UrhG).
 - ÖIF and parliamentary figures are facts quoted with their source; the documents themselves are not reproduced.
 
-> Vomigarbi, N. (2026). *{TITLE}* (Version {VERSION}) [Data set]. {REPO}
+> Vomigarbi, N. (2026). *{TITLE}* (Version {VERSION}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002137
 
 Interactive practice tool built on this dataset: [Integrationsprüfung]({SITE})
 
@@ -152,7 +153,7 @@ meta = {
  'license': 'CC-BY-4.0', 'language': ['de', 'en'], 'version': VERSION, 'date_checked': '2026-12-05',
  'temporal_coverage': '1946-01-01/2026-09-30', 'spatial_coverage': 'Austria (AT), 9 Bundesländer', 'upload_type': 'dataset',
  'files': [f for f, _ in FILES], 'repository': REPO,
- 'suggested_citation': f'Vomigarbi, N. (2026). {TITLE} (Version {VERSION}) [Data set]. {REPO}',
+ 'suggested_citation': f'Vomigarbi, N. (2026). {TITLE} (Version {VERSION}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002137',
 }
 json.dump(meta, open(os.path.join(ROOT, 'metadata.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 open(os.path.join(ROOT, 'CITATION.cff'), 'w', encoding='utf-8').write(f'''cff-version: 1.2.0
@@ -165,7 +166,11 @@ authors:
 type: dataset
 version: {VERSION}
 date-released: "2026-12-05"
+doi: 10.5281/zenodo.25002137
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25002137
+    description: "Zenodo"
   - type: doi
     value: 10.17632/b7hvz2n8v2.1
     description: "Mendeley Data"
